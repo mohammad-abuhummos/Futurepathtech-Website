@@ -10,21 +10,21 @@ export async function HeroV2() {
   const t = await getTranslations("home");
 
   return (
-    <section className="surface-forest relative overflow-hidden bg-forest text-white">
+    <section data-hero className="surface-forest relative overflow-hidden bg-forest text-white">
       <ChevronPattern opacity={0.09} />
       <div className="relative mx-auto grid w-full max-w-[1200px] grid-cols-1 items-center gap-10 px-6 py-16 sm:py-20 min-[1064px]:grid-cols-2 min-[1064px]:gap-14 min-[1064px]:py-[88px] min-[1064px]:pb-[104px]">
-        <div className="flex flex-col items-start gap-6">
-          <span className="inline-flex items-center gap-2 rounded-full bg-lime px-3.5 py-[7px] text-[13px] font-semibold text-forest">
+        <div data-hero-copy className="flex flex-col items-start gap-6">
+          <span data-hero-item className="inline-flex items-center gap-2 rounded-full bg-lime px-3.5 py-[7px] text-[13px] font-semibold text-forest">
             <Icon name="check" className="size-4" />
             {t("badge")}
           </span>
-          <h1 className="hero-title font-black text-white">
+          <h1 data-hero-item className="hero-title font-black text-white">
             {t("line1")}
             <br />
             <span className="text-lime">{t("line2")}</span>
           </h1>
-          <p className="max-w-[520px] text-[19px] leading-relaxed text-lime-light">{t("subtitle")}</p>
-          <div className="flex flex-wrap gap-2.5">
+          <p data-hero-item className="max-w-[520px] text-[19px] leading-relaxed text-lime-light">{t("subtitle")}</p>
+          <div data-hero-item className="flex flex-wrap gap-2.5">
             <Button href="/contact" size="lg">
               {t("primary")}
               <Icon name="arrow" directional className="size-[18px]" />
@@ -33,21 +33,25 @@ export async function HeroV2() {
               {t("secondary")}
             </Button>
           </div>
-          <div className="mt-3 flex w-full flex-wrap gap-x-[22px] gap-y-4 border-t border-forest-2 pt-6">
+          <div data-hero-item className="mt-3 flex w-full flex-wrap gap-x-[22px] gap-y-4 border-t border-forest-2 pt-6">
             <Office name={t("london")} detail={t("londonDetail")} />
             <Office name={t("amman")} detail={t("ammanDetail")} />
           </div>
         </div>
 
         <div className="relative min-[1064px]:py-7 min-[1064px]:ps-7 min-[1064px]:pe-6 min-[1064px]:pb-10">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-lg bg-forest-2">
+          <div
+            data-hero-frame
+            className="relative aspect-[4/5] overflow-hidden rounded-lg bg-forest-2 shadow-[inset_0_0_0_1px_rgba(255,255,255,0.22)]"
+          >
             <Image
               src="/images/home/hero-team-laptop.webp"
               alt={t("heroAlt")}
               fill
               priority
               sizes="(max-width: 1024px) 92vw, 540px"
-              className="object-cover"
+              data-hero-photo
+              className="object-cover will-change-transform"
             />
           </div>
 

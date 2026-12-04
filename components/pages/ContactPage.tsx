@@ -4,7 +4,6 @@ import { ContactForm } from "@/components/forms/ContactForm";
 import { DemoForm } from "@/components/forms/DemoForm";
 import { OfficeCard } from "@/components/ui/OfficeCard";
 import { PageHero } from "@/components/ui/PageHero";
-import { Placeholder } from "@/components/ui/Placeholder";
 import { Section } from "@/components/ui/Section";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { company } from "@/lib/site";
@@ -40,10 +39,11 @@ export async function ContactPage({
               phoneHref={company.jordan.phoneHref}
               note={t("joPhone")}
             />
-            <Placeholder>{t("joStreetPlaceholder")}</Placeholder>
             <p className="text-content">
               <span className="font-semibold text-forest">{t("emailLabel")}: </span>
-              {t("emailPlaceholder")}
+              <a href={company.emailHref} className="font-semibold text-forest">
+                {company.email}
+              </a>
             </p>
             <p className="text-content">
               <span className="font-semibold text-forest">{t("websiteLabel")}: </span>
@@ -51,10 +51,11 @@ export async function ContactPage({
                 {t("website")}
               </a>
             </p>
-            <p className="font-semibold text-forest">{t("hoursLabel")}</p>
-            <Placeholder>{t("hoursPlaceholder")}</Placeholder>
-            <p className="font-semibold text-forest">{t("socialLabel")}</p>
-            <Placeholder>{t("socialPlaceholder")}</Placeholder>
+            <div>
+              <p className="font-semibold text-forest">{t("hoursLabel")}</p>
+              <p className="mt-1 text-content">{t("hoursUk")}</p>
+              <p className="text-content">{t("hoursJordan")}</p>
+            </div>
           </div>
         </div>
       </Section>

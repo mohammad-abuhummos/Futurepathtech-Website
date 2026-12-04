@@ -3,6 +3,8 @@ export const siteUrl = "https://futurepathtech.dev";
 export const company = {
   legalName: "Futurepathtech Ltd",
   companyNumber: "17615792",
+  email: "info@futurepathtech.dev",
+  emailHref: "mailto:info@futurepathtech.dev",
   whatsapp: "https://wa.me/962796670530",
   uk: {
     phone: "+1 302 412 1220",

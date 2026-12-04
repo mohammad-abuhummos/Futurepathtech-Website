@@ -10,7 +10,7 @@ export async function ProductsShowcase() {
   return (
     <section id="products" className="bg-white py-20 sm:py-28">
       <div className="mx-auto flex w-full max-w-[1200px] flex-col gap-12 px-6">
-        <div className="flex max-w-[720px] flex-col gap-3.5">
+        <div data-reveal className="flex max-w-[720px] flex-col gap-3.5">
           <p className="text-[13px] font-semibold tracking-[0.08em] text-content uppercase">
             {t("productsEyebrow")}
           </p>
@@ -97,7 +97,7 @@ function ProductCard({
   preview: React.ReactNode;
 }) {
   return (
-    <article className="group flex flex-col gap-5 rounded-lg bg-mist p-7 transition-transform duration-200 hover:-translate-y-1 motion-reduce:transform-none">
+    <article data-reveal className="group flex flex-col gap-5 rounded-lg bg-mist p-7 transition duration-200 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(14,15,12,0.08)] motion-reduce:transform-none">
       <div className="rounded-md transition-shadow duration-200 group-hover:shadow-[0_18px_40px_rgba(14,15,12,0.18)]">
         {preview}
       </div>

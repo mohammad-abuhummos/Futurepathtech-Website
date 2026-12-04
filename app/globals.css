@@ -115,18 +115,6 @@ html[dir="rtl"] .icon-flip {
   .rise {
     animation: rise 0.4s ease-out both;
   }
-
-  .hero-card {
-    animation: rise 300ms ease-out both;
-  }
-
-  .hero-card-2 {
-    animation-delay: 300ms;
-  }
-
-  .hero-card-3 {
-    animation-delay: 600ms;
-  }
 }
 
 @keyframes rise {

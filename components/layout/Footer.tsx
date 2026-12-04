@@ -54,7 +54,9 @@ export function Footer() {
             >
               {t("amman")} {company.jordan.phone}
             </a>
-            <p className="text-sm text-lime-light">{t("emailPlaceholder")}</p>
+            <a className="min-h-11 text-sm text-lime-light hover:text-white" href={company.emailHref}>
+              {company.email}
+            </a>
           </FooterColumn>
         </div>
       </div>

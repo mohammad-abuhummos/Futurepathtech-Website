@@ -12,7 +12,7 @@ export async function ServicesBento() {
   return (
     <section id="services" className="bg-mist py-20 sm:py-28">
       <div className="mx-auto flex w-full max-w-[1200px] flex-col gap-12 px-6">
-        <div className="flex flex-wrap items-end justify-between gap-8">
+        <div data-reveal className="flex flex-wrap items-end justify-between gap-8">
           <div className="flex max-w-[640px] flex-col gap-3.5">
             <p className="text-[13px] font-semibold tracking-[0.08em] text-content uppercase">
               {t("whatEyebrow")}
@@ -22,7 +22,7 @@ export async function ServicesBento() {
           <p className="max-w-[440px] text-[17px] leading-relaxed text-content">{t("whatIntro")}</p>
         </div>
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
-          <article className="flex flex-col gap-[22px] rounded-md bg-white p-8">
+          <article data-reveal className="flex flex-col gap-[22px] rounded-md bg-white p-8 shadow-[0_1px_0_rgba(14,15,12,0.04)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(14,15,12,0.08)] motion-reduce:transform-none">
             <CodePreview title={t("codeTitle")} status={t("codeStatus")} />
             <div className="flex flex-col gap-2.5">
               <h3 className="text-[30px] font-black tracking-[-0.035em] text-forest">{t("techTitle")}</h3>
@@ -34,7 +34,7 @@ export async function ServicesBento() {
               <Icon name="arrow" directional className="size-4" />
             </Link>
           </article>
-          <article className="surface-forest flex flex-col gap-[22px] rounded-md bg-forest p-8">
+          <article data-reveal className="surface-forest flex flex-col gap-[22px] rounded-md bg-forest p-8 transition duration-200 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(14,15,12,0.16)] motion-reduce:transform-none">
             <CampaignPreview
               title={t("campaignTitle")}
               metrics={[t("reach"), t("clicks"), t("sales")]}

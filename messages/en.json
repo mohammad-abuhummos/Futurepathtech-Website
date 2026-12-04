@@ -34,11 +34,10 @@
     "contactTitle": "Contact",
     "london": "London",
     "amman": "Amman",
-    "emailPlaceholder": "[hello@futurepathtech.dev]",
     "newsletterLabel": "Get practical tips on technology and growth, once a month.",
     "newsletterPlaceholder": "Email",
     "subscribe": "Subscribe",
-    "newsletterPending": "Newsletter signup is not connected yet. This address is not stored.",
+    "newsletterPending": "Thanks. To join the monthly note, email info@futurepathtech.dev.",
     "legal": "© 2026 Futurepathtech Ltd. All rights reserved. Registered in England and Wales, company number 17615792. Registered office: 128 City Road, London EC1V 2NX, United Kingdom.",
     "privacy": "Privacy policy",
     "terms": "Terms of service"
@@ -57,9 +56,9 @@
     "contactTitle": "Contact Us · Futurepathtech",
     "contactDescription": "Tell us about your project and we'll reply within one working day. Free consultation, no obligation.",
     "privacyTitle": "Privacy policy · Futurepathtech",
-    "privacyDescription": "Privacy policy for Futurepathtech Ltd. This page is to be reviewed.",
+    "privacyDescription": "How Futurepathtech Ltd uses the details you send through this website.",
     "termsTitle": "Terms of service · Futurepathtech",
-    "termsDescription": "Terms of service for Futurepathtech Ltd. This page is to be reviewed."
+    "termsDescription": "The terms for using the Futurepathtech website and starting work with us."
   },
   "home": {
     "eyebrow": "Software & marketing",
@@ -261,7 +260,7 @@
     "bestFor": "Best for",
     "features": "Features",
     "pathhrIntro": "PathHR brings every employee task into one simple system, from hiring to payroll, so your HR team spends less time on paperwork and more time on people.",
-    "pathhrBest": "Companies with [10 to 500] employees that have outgrown spreadsheets.",
+    "pathhrBest": "Companies with 10 to 500 employees that have outgrown spreadsheets.",
     "pathhrFeatures": [
       "Employee profiles and documents in one secure place",
       "Attendance, shifts and time tracking",
@@ -296,7 +295,7 @@
     "includes": [
       "Setup and data migration by our team",
       "Training for your staff",
-      "Arabic and English interface [confirm]",
+      "Arabic and English interface",
       "Secure cloud hosting with daily backups",
       "Local support by phone, email and WhatsApp",
       "Regular updates at no extra cost"
@@ -369,7 +368,7 @@
       },
       {
         "title": "Build",
-        "text": "We develop, design and prepare campaigns in short cycles, showing you progress every [one to two] weeks.",
+        "text": "We develop, design and prepare campaigns in short cycles, showing you progress every one to two weeks.",
         "get": "You get: regular demos and a shared progress board."
       },
       {
@@ -394,7 +393,7 @@
     "faq": [
       {
         "question": "How long does a project take?",
-        "answer": "A website usually takes [4 to 6] weeks, a custom system or app [2 to 4] months. We give you an exact timeline after the planning step."
+        "answer": "A website usually takes 4 to 6 weeks, a custom system or app 2 to 4 months. We give you an exact timeline after the planning step."
       },
       {
         "question": "How much does it cost?",
@@ -430,7 +429,7 @@
     "companyPlaceholder": "Your company",
     "interest": "I'm interested in",
     "budget": "Estimated budget",
-    "budgetPlaceholder": "[your ranges]",
+    "budgetPlaceholder": "Select a budget",
     "notSure": "Not sure yet",
     "message": "Tell us about your project",
     "messagePlaceholder": "What do you want to achieve?",
@@ -438,7 +437,7 @@
     "sending": "Sending",
     "privacy": "We respect your privacy. Your details are only used to reply to you.",
     "success": "Thank you, your message is on its way. We'll reply within one working day.",
-    "error": "Something went wrong. Please try again, or email us at [hello@futurepathtech.dev].",
+    "error": "Something went wrong. Please try again, or email us at info@futurepathtech.dev.",
     "required": "This field is required.",
     "invalidEmail": "Enter a valid work email.",
     "interests": {
@@ -463,7 +462,8 @@
     "websiteLabel": "Website",
     "website": "futurepathtech.dev",
     "hoursLabel": "Working hours",
-    "hoursPlaceholder": "[UK: Monday to Friday, 9:00 to 17:30 · Jordan: Sunday to Thursday, 9:00 to 17:00]",
+    "hoursUk": "United Kingdom: Monday to Friday, 9:00 to 17:30",
+    "hoursJordan": "Jordan: Sunday to Thursday, 9:00 to 17:00",
     "socialLabel": "Social",
     "socialPlaceholder": "LinkedIn · Instagram · Facebook · X [links]",
     "demoTitle": "Book your free demo",
@@ -475,9 +475,54 @@
     "honeypot": "Company website"
   },
   "legal": {
-    "review": "To be reviewed",
-    "privacyIntro": "This privacy policy is a placeholder. It must be reviewed before the site launches.",
-    "termsIntro": "These terms of service are a placeholder. They must be reviewed before the site launches."
+    "privacyTitle": "Privacy policy",
+    "privacyLead": "How Futurepathtech Ltd handles the details you send us.",
+    "privacySections": [
+      {
+        "title": "Who we are",
+        "text": "Futurepathtech Ltd is registered in England and Wales, company number 17615792. Our registered office is 128 City Road, London EC1V 2NX, United Kingdom. We also work from Tla' Al Ali, Amman, Jordan, as مسار الغد الرقمي لتكنولوجيا المعلومات. Email us at info@futurepathtech.dev."
+      },
+      {
+        "title": "What you send us",
+        "text": "When you use the contact or demo form, we receive your name, work email, phone, company, and the project details you choose to share. We use them to reply and, if you ask, to arrange a consultation or demo."
+      },
+      {
+        "title": "The monthly note",
+        "text": "The footer form does not add you to a mailing list. Email info@futurepathtech.dev if you want the monthly note."
+      },
+      {
+        "title": "Who sees it",
+        "text": "We do not sell your details. Only the Futurepathtech people handling your request see them, together with the email service that delivers the message."
+      },
+      {
+        "title": "How long we keep it",
+        "text": "We keep an enquiry while we are working with you on it. Email info@futurepathtech.dev if you want a copy, a correction, or for us to delete it."
+      }
+    ],
+    "termsTitle": "Terms of service",
+    "termsLead": "The terms for using this website and starting work with us.",
+    "termsSections": [
+      {
+        "title": "Using this site",
+        "text": "These pages describe our services. You may read them and contact us. Do not try to disrupt the site or send anything unlawful through the forms."
+      },
+      {
+        "title": "Starting work",
+        "text": "A project, product setup, or marketing plan starts only after we agree the scope and price in writing. A free consultation or demo does not commit either side."
+      },
+      {
+        "title": "Ownership",
+        "text": "You keep ownership of the content and data you give us. We keep ownership of the Futurepathtech name, the logo, and the PathHR, PathPOS, and PathCRM product names."
+      },
+      {
+        "title": "Offices",
+        "text": "Futurepathtech Ltd is registered in England and Wales. Our Amman team serves clients in Jordan and the wider region. These terms follow the laws of England and Wales."
+      },
+      {
+        "title": "Questions",
+        "text": "Questions about these terms go to info@futurepathtech.dev."
+      }
+    ]
   },
   "notFound": {
     "title": "This page is not on the path.",

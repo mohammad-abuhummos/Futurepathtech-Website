@@ -11,7 +11,7 @@ export async function CtaSplit() {
   return (
     <section id="contact" className="bg-white py-20 sm:py-28">
       <div className="mx-auto w-full max-w-[1200px] px-6">
-        <div className="surface-forest relative grid grid-cols-1 overflow-hidden rounded-lg bg-forest lg:grid-cols-2">
+        <div data-reveal className="surface-forest relative grid grid-cols-1 overflow-hidden rounded-lg bg-forest lg:grid-cols-2">
           <ChevronPattern opacity={0.09} />
           <div className="relative flex min-w-0 flex-col justify-center gap-5 px-6 py-12 text-white sm:px-14 sm:py-16">
             <h2 className="section-title font-black text-white">{t("ctaTitle")}</h2>
@@ -33,7 +33,7 @@ export async function CtaSplit() {
             </div>
           </div>
           <div className="relative min-w-0 p-6">
-            <div className="relative aspect-[4/3] h-full min-h-[240px] overflow-hidden rounded-[24px]">
+            <div className="relative aspect-[4/3] h-full min-h-[240px] overflow-hidden rounded-[24px] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.18)]">
               <Image
                 src="/images/home/support-call.webp"
                 alt={t("ctaAlt")}

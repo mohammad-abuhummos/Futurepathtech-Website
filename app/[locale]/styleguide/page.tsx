@@ -5,7 +5,6 @@ import { Button } from "@/components/ui/Button";
 import { FAQ } from "@/components/ui/FAQ";
 import { Icon } from "@/components/ui/Icon";
 import { OfficeCard } from "@/components/ui/OfficeCard";
-import { Placeholder } from "@/components/ui/Placeholder";
 import { ProcessSteps } from "@/components/ui/ProcessSteps";
 import { ProductCard } from "@/components/ui/ProductCard";
 import { Section } from "@/components/ui/Section";
@@ -152,11 +151,6 @@ export default async function StyleGuidePage({ params }: Props) {
           phone={contact("ukPhone")}
           phoneHref="tel:+13024121220"
         />
-      </Section>
-
-      <Section tone="white">
-        <SectionHeader eyebrow="08" title={t("placeholder")} />
-        <Placeholder>{home("resultsPlaceholder")}</Placeholder>
       </Section>
 
       <CTASection title={home("ctaTitle")} text={home("ctaText")} primary={{ href: "/contact", label: home("primary") }} />

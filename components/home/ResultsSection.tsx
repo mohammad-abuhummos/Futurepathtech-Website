@@ -3,65 +3,57 @@ import { getTranslations } from "next-intl/server";
 import { caseStudies } from "@/content/case-studies";
 import { testimonials } from "@/content/testimonials";
 
-
 export async function ResultsSection() {
   const t = await getTranslations("home");
-  const isDev = process.env.NODE_ENV !== "production";
   const studies = caseStudies;
   const quotes = testimonials;
 
-  if (!isDev && studies.length === 0 && quotes.length === 0) return null;
+  if (studies.length === 0 && quotes.length === 0) return null;
 
   return (
     <section className="bg-mist py-20 sm:py-28">
       <div className="mx-auto flex w-full max-w-[1200px] flex-col gap-10 px-6">
-        {studies.length > 0 || isDev ? (
+        {studies.length > 0 ? (
           <>
-            <div className="flex flex-col gap-3.5">
+            <div data-reveal className="flex flex-col gap-3.5">
               <p className="text-[13px] font-semibold tracking-[0.08em] text-content uppercase">
                 {t("resultsEyebrow")}
               </p>
               <h2 className="section-title font-black text-forest">{t("resultsTitle")}</h2>
             </div>
             <div className="grid gap-5 lg:grid-cols-3">
-              {studies.length > 0
-                ? studies.map((study) => (
-                    <article key={study.client} className="flex flex-col overflow-hidden rounded-md bg-white">
-                      <div className="relative aspect-[16/10]">
-                        <Image
-                          src={study.image}
-                          alt={study.imageAlt}
-                          fill
-                          sizes="(max-width: 1024px) 92vw, 360px"
-                          className="object-cover"
-                        />
-                      </div>
-                      <StudyCopy client={study.client} work={study.work} result={study.result} />
-                    </article>
-                  ))
-                : (t.raw("photoSlots") as string[]).map((shot) => (
-                    <article key={shot} className="flex flex-col overflow-hidden rounded-md bg-white">
-                      <PhotoPlaceholder label={shot} />
-                      <StudyCopy client={t("clientSlot")} work={t("workSlot")} result={t("resultSlot")} />
-                    </article>
-                  ))}
+              {studies.map((study) => (
+                <article key={study.client} data-reveal className="flex flex-col overflow-hidden rounded-md bg-white">
+                  <div className="relative aspect-[16/10]">
+                    <Image
+                      src={study.image}
+                      alt={study.imageAlt}
+                      fill
+                      sizes="(max-width: 1024px) 92vw, 360px"
+                      className="object-cover"
+                    />
+                  </div>
+                  <div className="flex flex-col gap-2 p-[22px]">
+                    <span className="text-xs font-bold tracking-[0.06em] text-content">{study.client}</span>
+                    <h3 className="text-xl font-extrabold tracking-[-0.03em] text-forest">{study.work}</h3>
+                    <span className="self-start rounded-full bg-lime-light px-3 py-1.5 text-[13px] font-bold text-forest">
+                      {study.result}
+                    </span>
+                  </div>
+                </article>
+              ))}
             </div>
           </>
         ) : null}
 
-        {quotes.length > 0 || isDev ? (
+        {quotes.length > 0 ? (
           <>
-            <h2 className="section-title mt-6 font-black text-forest">{t("quotesTitle")}</h2>
+            <h2 data-reveal className="section-title mt-6 font-black text-forest">{t("quotesTitle")}</h2>
             <div className="grid gap-5 lg:grid-cols-2">
-              {(quotes.length > 0
-                ? quotes
-                : [
-                    { quote: t("quoteSlot"), name: t("nameSlot"), role: t("roleSlot"), initial: "A", tone: "lime" as const },
-                    { quote: t("quoteSlot"), name: t("nameSlot"), role: t("roleSlot"), initial: "B", tone: "sky" as const },
-                  ]
-              ).map((quote, index) => (
+              {quotes.map((quote) => (
                 <figure
-                  key={`${quote.name}-${index}`}
+                  key={quote.name}
+                  data-reveal
                   className="surface-forest flex flex-col gap-6 rounded-lg bg-forest p-8 text-white"
                 >
                   <svg width="36" height="36" viewBox="0 0 24 24" fill="#9FE870" aria-hidden="true">
@@ -87,37 +79,7 @@ export async function ResultsSection() {
             </div>
           </>
         ) : null}
-
-        {isDev ? <p className="text-[13px] text-content">{t("placeholderNote")}</p> : null}
       </div>
     </section>
-  );
-}
-
-function StudyCopy({ client, work, result }: { client: string; work: string; result: string }) {
-  return (
-    <div className="flex flex-col gap-2 p-[22px]">
-      <span className="text-xs font-bold tracking-[0.06em] text-content">{client}</span>
-      <h3 className="text-xl font-extrabold tracking-[-0.03em] text-forest">{work}</h3>
-      <span className="self-start rounded-full bg-lime-light px-3 py-1.5 text-[13px] font-bold text-forest">
-        {result}
-      </span>
-    </div>
-  );
-}
-
-function PhotoPlaceholder({ label }: { label: string }) {
-  return (
-    <div className="relative flex aspect-[16/10] items-center justify-center overflow-hidden bg-lime-light">
-      <div className="relative flex max-w-[280px] flex-col items-center gap-2.5 px-6 text-center text-forest-2">
-        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-          <rect x="3" y="5" width="18" height="14" rx="3" />
-          <circle cx="9" cy="10.5" r="1.8" />
-          <path d="M21 16l-5-5-8 8" />
-        </svg>
-        <div className="text-[11px] font-bold tracking-[0.1em]">PHOTO</div>
-        <p className="text-sm leading-snug">{label}</p>
-      </div>
-    </div>
   );
 }

@@ -18,7 +18,7 @@ async function clientKey() {
 
 async function sendEmail(subject: string, text: string) {
   const apiKey = process.env.RESEND_API_KEY;
-  const to = process.env.CONTACT_TO_EMAIL;
+  const to = process.env.CONTACT_TO_EMAIL || "info@futurepathtech.dev";
   const from = process.env.CONTACT_FROM_EMAIL;
 
   if (!apiKey || !to || !from) return false;

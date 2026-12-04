@@ -23,14 +23,20 @@ export default async function PrivacyPage({ params }: Props) {
   const locale = assertLocale((await params).locale);
   setRequestLocale(locale);
   const t = await getTranslations("legal");
+  const sections = t.raw("privacySections") as { title: string; text: string }[];
 
   return (
     <>
-      <PageHero title={t("review")} subtitle={t("privacyIntro")} />
+      <PageHero title={t("privacyTitle")} subtitle={t("privacyLead")} />
       <Section>
-        <p className="max-w-2xl rounded-md border border-dashed border-forest/40 bg-white p-6 text-content">
-          {t("privacyIntro")}
-        </p>
+        <div className="flex max-w-3xl flex-col gap-8">
+          {sections.map((section) => (
+            <article key={section.title}>
+              <h2 className="text-2xl font-extrabold text-forest">{section.title}</h2>
+              <p className="mt-3 text-lg leading-relaxed text-content">{section.text}</p>
+            </article>
+          ))}
+        </div>
       </Section>
     </>
   );

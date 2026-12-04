@@ -2,6 +2,7 @@ import { setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { CtaSplit } from "@/components/home/CtaSplit";
 import { HeroV2 } from "@/components/home/HeroV2";
+import { HomeMotion } from "@/components/home/HomeMotion";
 import { LogoStrip } from "@/components/home/LogoStrip";
 import { ProcessTimeline } from "@/components/home/ProcessTimeline";
 import { ProductsShowcase } from "@/components/home/ProductsShowcase";
@@ -13,7 +14,7 @@ export async function HomePage({ locale }: { locale: Locale }) {
   setRequestLocale(locale);
 
   return (
-    <>
+    <HomeMotion>
       <HeroV2 />
       <LogoStrip />
       <ServicesBento />
@@ -22,6 +23,6 @@ export async function HomePage({ locale }: { locale: Locale }) {
       <ProcessTimeline />
       <ResultsSection />
       <CtaSplit />
-    </>
+    </HomeMotion>
   );
 }

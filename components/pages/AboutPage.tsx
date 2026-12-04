@@ -2,7 +2,6 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { CTASection } from "@/components/ui/CTASection";
 import { PageHero } from "@/components/ui/PageHero";
-import { Placeholder } from "@/components/ui/Placeholder";
 import { Section } from "@/components/ui/Section";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 
@@ -21,9 +20,6 @@ export async function AboutPage({ locale }: { locale: Locale }) {
           {story.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
-        </div>
-        <div className="mt-6">
-          <Placeholder>{t("founderPlaceholder")}</Placeholder>
         </div>
       </Section>
       <Section tone="white">
@@ -64,7 +60,6 @@ export async function AboutPage({ locale }: { locale: Locale }) {
       </Section>
       <Section>
         <SectionHeader title={t("teamTitle")} intro={t("teamText")} />
-        <Placeholder>{t("teamPlaceholder")}</Placeholder>
       </Section>
       <CTASection title={t("ctaTitle")} primary={{ href: "/contact", label: t("ctaButton") }} />
     </>

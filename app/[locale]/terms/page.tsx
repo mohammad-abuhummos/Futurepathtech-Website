@@ -23,14 +23,20 @@ export default async function TermsPage({ params }: Props) {
   const locale = assertLocale((await params).locale);
   setRequestLocale(locale);
   const t = await getTranslations("legal");
+  const sections = t.raw("termsSections") as { title: string; text: string }[];
 
   return (
     <>
-      <PageHero title={t("review")} subtitle={t("termsIntro")} />
+      <PageHero title={t("termsTitle")} subtitle={t("termsLead")} />
       <Section>
-        <p className="max-w-2xl rounded-md border border-dashed border-forest/40 bg-white p-6 text-content">
-          {t("termsIntro")}
-        </p>
+        <div className="flex max-w-3xl flex-col gap-8">
+          {sections.map((section) => (
+            <article key={section.title}>
+              <h2 className="text-2xl font-extrabold text-forest">{section.title}</h2>
+              <p className="mt-3 text-lg leading-relaxed text-content">{section.text}</p>
+            </article>
+          ))}
+        </div>
       </Section>
     </>
   );

@@ -3,7 +3,6 @@ import type { Locale } from "@/i18n/routing";
 import { Button } from "@/components/ui/Button";
 import { CTASection } from "@/components/ui/CTASection";
 import { PageHero } from "@/components/ui/PageHero";
-import { Placeholder } from "@/components/ui/Placeholder";
 import { Section } from "@/components/ui/Section";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 
@@ -39,7 +38,6 @@ export async function ServicesPage({ locale }: { locale: Locale }) {
       </Section>
       <Section tone="white">
         <SectionHeader title={t("whoTitle")} intro={t("whoText")} />
-        <Placeholder>{t("industriesPlaceholder")}</Placeholder>
       </Section>
       <CTASection
         title={t("ctaTitle")}

@@ -11,8 +11,8 @@ export async function WhyUs() {
   return (
     <section id="about" className="bg-mist py-20 sm:py-28">
       <div className="mx-auto grid w-full max-w-[1200px] grid-cols-1 items-center gap-12 px-6 min-[1064px]:grid-cols-2 min-[1064px]:gap-16">
-        <div className="relative">
-          <div className="relative aspect-square overflow-hidden rounded-lg">
+        <div data-reveal className="relative">
+          <div className="relative aspect-square overflow-hidden rounded-lg shadow-[0_18px_40px_rgba(14,15,12,0.08)]">
             <Image
               src="/images/home/team-planning.webp"
               alt={t("teamAlt")}
@@ -33,13 +33,16 @@ export async function WhyUs() {
           </div>
         </div>
         <div className="flex flex-col gap-3">
-          <p className="text-[13px] font-semibold tracking-[0.08em] text-content uppercase">
-            {t("whyEyebrow")}
-          </p>
-          <h2 className="section-title mb-3 font-black text-forest">{t("whyTitle")}</h2>
+          <div data-reveal>
+            <p className="text-[13px] font-semibold tracking-[0.08em] text-content uppercase">
+              {t("whyEyebrow")}
+            </p>
+            <h2 className="section-title mb-3 font-black text-forest">{t("whyTitle")}</h2>
+          </div>
           {reasons.map((reason, index) => (
             <div
               key={reason.title}
+              data-reveal
               className="grid grid-cols-[48px_minmax(0,1fr)] gap-4 border-b border-line py-5"
             >
               <span className="flex size-12 items-center justify-center rounded-[14px] bg-white text-forest">
