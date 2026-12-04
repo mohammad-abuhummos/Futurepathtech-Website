@@ -1,0 +1,445 @@
+{
+  "common": {
+    "skip": "Skip to content",
+    "whatsapp": "Talk to us on WhatsApp"
+  },
+  "nav": {
+    "primary": "Primary",
+    "services": "Services",
+    "products": "Products",
+    "howWeWork": "How we work",
+    "about": "About",
+    "contact": "Contact",
+    "startProject": "Start a project",
+    "language": "Language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menu": "Menu"
+  },
+  "footer": {
+    "slogan": "Build. Grow. Move forward.",
+    "line": "Futurepathtech Ltd builds software and runs digital marketing for businesses ready to grow.",
+    "servicesTitle": "Services",
+    "customSoftware": "Custom software",
+    "websites": "Websites",
+    "mobileApps": "Mobile apps",
+    "marketing": "Digital marketing",
+    "branding": "Branding",
+    "seo": "SEO",
+    "productsTitle": "Products",
+    "companyTitle": "Company",
+    "about": "About",
+    "howWeWork": "How we work",
+    "contact": "Contact",
+    "contactTitle": "Contact",
+    "london": "London",
+    "amman": "Amman",
+    "emailPlaceholder": "[hello@futurepathtech.dev]",
+    "newsletterLabel": "Get practical tips on technology and growth, once a month.",
+    "newsletterPlaceholder": "Email",
+    "subscribe": "Subscribe",
+    "newsletterPending": "Newsletter signup is not connected yet. This address is not stored.",
+    "legal": "© 2026 Futurepathtech Ltd. All rights reserved. Registered in England and Wales, company number 17615792. Registered office: 128 City Road, London EC1V 2NX, United Kingdom.",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service"
+  },
+  "meta": {
+    "homeTitle": "Futurepathtech · Software Development & Digital Marketing",
+    "homeDescription": "We build software, websites and apps, and run the marketing that grows them. One team, offices in London and Amman.",
+    "servicesTitle": "Software & Marketing Services · Futurepathtech",
+    "servicesDescription": "Custom software, websites, mobile apps, branding, social media, paid ads and SEO, planned and delivered by one team.",
+    "productsTitle": "PathHR, PathPOS & PathCRM · Futurepathtech",
+    "productsDescription": "Ready-made HR, point-of-sale and CRM systems with setup, training and local support. Book a free demo.",
+    "aboutTitle": "About Us · Futurepathtech",
+    "aboutDescription": "Meet the technology and marketing team helping businesses move forward with confidence.",
+    "processTitle": "Our Process · Futurepathtech",
+    "processDescription": "A clear five-step path from idea to growth: discover, plan, build, launch and grow. Fixed scope, no surprises.",
+    "contactTitle": "Contact Us · Futurepathtech",
+    "contactDescription": "Tell us about your project and we'll reply within one working day. Free consultation, no obligation.",
+    "privacyTitle": "Privacy policy · Futurepathtech",
+    "privacyDescription": "Privacy policy for Futurepathtech Ltd. This page is to be reviewed.",
+    "termsTitle": "Terms of service · Futurepathtech",
+    "termsDescription": "Terms of service for Futurepathtech Ltd. This page is to be reviewed."
+  },
+  "home": {
+    "eyebrow": "Software & marketing",
+    "title": "Software that builds. Marketing that grows.",
+    "subtitle": "We design and build the systems your business runs on, then bring the customers to them. One team, one plan, one direction.",
+    "primary": "Start a project",
+    "secondary": "Explore our products",
+    "offices": "Offices in London and Amman, serving businesses across the UK, Jordan and the Middle East",
+    "logoStrip": "Teams that move forward with us",
+    "whatTitle": "Two strengths. One partner.",
+    "whatIntro": "Most businesses hire one company to build and another to market, then spend months making them talk to each other. We do both, so your product and your growth plan are designed together from day one.",
+    "techTitle": "Technology solutions",
+    "techText": "Custom software, websites, mobile apps and business systems, built to be fast, secure and easy to grow.",
+    "techLink": "See technology services",
+    "marketingTitle": "Digital marketing",
+    "marketingText": "Strategy, branding, social media, paid ads and SEO that turn attention into customers you can measure.",
+    "marketingLink": "See marketing services",
+    "productsTitle": "Ready-made systems, built by the same team.",
+    "productsIntro": "Need something that works today? Our products run the everyday parts of your business, and we set them up for you.",
+    "demo": "Request a demo",
+    "whyTitle": "Why businesses choose us",
+    "why": [
+      {
+        "title": "One team, end to end.",
+        "text": "Strategy, design, development and marketing under one roof. One contact, no handovers."
+      },
+      {
+        "title": "Built around results.",
+        "text": "Every project starts with the result you want, such as more sales, less admin or faster service, and we report against it."
+      },
+      {
+        "title": "Clear from the start.",
+        "text": "Fixed scopes, honest timelines and a price you agree to before we begin."
+      },
+      {
+        "title": "Here after launch.",
+        "text": "Support, updates and growth campaigns that keep your product working and your numbers moving."
+      }
+    ],
+    "processTitle": "From idea to growth in five steps",
+    "processLine": "You always know what happens next, what it costs and when it's done.",
+    "processLink": "See how we work",
+    "steps": ["Discover", "Plan", "Build", "Launch", "Grow"],
+    "resultsTitle": "Work that moved the numbers",
+    "resultsPlaceholder": "Add 2 or 3 short case studies with a real result each. Format: Client name, what we did, one result. Example format only: \"[Client], [what we built or ran], [result, e.g. 40% more online orders in 3 months]\".",
+    "quotesTitle": "What our clients say",
+    "quotesPlaceholder": "Add 2 or 3 real quotes, each with the person's name, role and company. Use only quotes your clients have approved.",
+    "ctaTitle": "Ready to move forward?",
+    "ctaText": "Tell us where you want your business to be. We'll show you the path to get there, free and with no obligation."
+  },
+  "products": {
+    "pathhr": {
+      "name": "PathHR",
+      "tagline": "People, managed forward.",
+      "summary": "Employees, attendance, leave and payroll in one place."
+    },
+    "pathpos": {
+      "name": "PathPOS",
+      "tagline": "Sell faster, anywhere.",
+      "summary": "Checkout, payments and inventory for shops and restaurants."
+    },
+    "pathcrm": {
+      "name": "PathCRM",
+      "tagline": "Every customer, one path.",
+      "summary": "Leads, deals and follow-ups, from first contact to loyal customer."
+    }
+  },
+  "services": {
+    "title": "Everything you need to build and grow, in one team.",
+    "subtitle": "From the first line of code to the first thousand customers, we plan, build and market your business as one connected project.",
+    "techTitle": "Technology solutions",
+    "techIntro": "Technology should make your business faster and simpler, not harder. We build software around how you actually work, and make sure it's secure, reliable and ready to grow with you.",
+    "techCta": "Discuss your project",
+    "tech": [
+      {
+        "title": "Custom software",
+        "text": "Systems built around your workflow, from internal tools to complete platforms."
+      },
+      {
+        "title": "Websites",
+        "text": "Fast, modern, mobile-first websites and online stores that turn visitors into customers."
+      },
+      {
+        "title": "Mobile apps",
+        "text": "iOS and Android apps your customers enjoy using, built to scale."
+      },
+      {
+        "title": "Business systems",
+        "text": "HR, POS, CRM and ERP solutions, ready-made or tailored to your needs."
+      },
+      {
+        "title": "Cloud & integrations",
+        "text": "Hosting, migration and connecting the tools you already use, so data flows without copy and paste."
+      },
+      {
+        "title": "Support & maintenance",
+        "text": "Monitoring, updates and fixes that keep everything running after launch."
+      }
+    ],
+    "marketingTitle": "Digital marketing",
+    "marketingIntro": "Great products still need to be found. We build marketing that brings the right people to your business and shows you, in numbers, what each campaign returns.",
+    "marketingCta": "Grow your business",
+    "marketing": [
+      {
+        "title": "Strategy",
+        "text": "A clear plan: who your customers are, where to reach them and what to say."
+      },
+      {
+        "title": "Branding",
+        "text": "Logos, visual identity and brand voice that make you recognisable and trusted."
+      },
+      {
+        "title": "Social media",
+        "text": "Content, community and management across the platforms your customers use."
+      },
+      {
+        "title": "Paid advertising",
+        "text": "Google, Meta, TikTok and LinkedIn campaigns, tracked from click to sale."
+      },
+      {
+        "title": "SEO & content",
+        "text": "Websites and articles that rank on Google and keep bringing visitors."
+      },
+      {
+        "title": "Analytics & reporting",
+        "text": "Dashboards and monthly reports that show what works and what to change."
+      }
+    ],
+    "togetherTitle": "When the builders and the marketers are one team",
+    "togetherText": "Your website is built with SEO from day one. Your app launches with a campaign ready. Your CRM feeds your marketing with real customer data. Nothing gets lost between agencies, and you get one plan, one contact and one report.",
+    "whoTitle": "Built for growing businesses",
+    "whoText": "We work with startups launching their first product, growing businesses ready to go digital, and established companies modernising old systems.",
+    "industriesPlaceholder": "List your main industries, e.g. retail, restaurants, healthcare, education, real estate.",
+    "ctaTitle": "Not sure what you need?",
+    "ctaText": "Book a free 30-minute consultation. We'll listen, ask the right questions and recommend the simplest path forward.",
+    "ctaButton": "Book a free consultation"
+  },
+  "productPage": {
+    "title": "Systems that run your business, so you can grow it.",
+    "subtitle": "The Path family covers your people, your sales and your customers. Each product works on its own and even better together, and every one comes with setup, training and local support.",
+    "demo": "Request a demo",
+    "see": "See {name} in action",
+    "bestFor": "Best for",
+    "features": "Features",
+    "pathhrIntro": "PathHR brings every employee task into one simple system, from hiring to payroll, so your HR team spends less time on paperwork and more time on people.",
+    "pathhrBest": "Companies with [10 to 500] employees that have outgrown spreadsheets.",
+    "pathhrFeatures": [
+      "Employee profiles and documents in one secure place",
+      "Attendance, shifts and time tracking",
+      "Leave requests and approvals in a few taps",
+      "Payroll, allowances and deductions calculated automatically",
+      "Performance reviews and goals",
+      "Self-service app for employees"
+    ],
+    "pathposIntro": "PathPOS makes checkout quick for your customers and simple for your staff, while keeping stock, sales and branches in sync in real time.",
+    "pathposBest": "Retail shops, restaurants, cafés and multi-branch stores.",
+    "pathposFeatures": [
+      "Fast checkout on tablet, desktop or mobile",
+      "Cash, card and digital payments",
+      "Live inventory with low-stock alerts",
+      "Multi-branch management from one dashboard",
+      "Daily sales reports and best-seller insights",
+      "Works offline and syncs when you're back online"
+    ],
+    "pathcrmIntro": "PathCRM shows your whole sales pipeline at a glance, so no lead is forgotten and every customer gets the right follow-up at the right time.",
+    "pathcrmBest": "Sales teams, agencies and service businesses.",
+    "pathcrmFeatures": [
+      "Leads and contacts in one place",
+      "Visual sales pipeline with deal stages",
+      "Reminders, tasks and follow-ups",
+      "Email and WhatsApp history with each customer",
+      "Sales reports and team performance",
+      "Connects with your marketing campaigns"
+    ],
+    "familyTitle": "One family, connected.",
+    "familyText": "Sales from PathPOS show up in your customer records in PathCRM. Staff schedules from PathHR match your busiest selling hours. One login, one support team, one partner.",
+    "includesTitle": "What every product includes",
+    "includes": [
+      "Setup and data migration by our team",
+      "Training for your staff",
+      "Arabic and English interface [confirm]",
+      "Secure cloud hosting with daily backups",
+      "Local support by phone, email and WhatsApp",
+      "Regular updates at no extra cost"
+    ],
+    "ctaTitle": "See it working with your own business in mind.",
+    "ctaText": "Book a free 30-minute demo. We'll show you the features that matter to you, not a generic tour."
+  },
+  "about": {
+    "title": "We build the path between where you are and where you want to be.",
+    "subtitle": "Futurepathtech Ltd is a technology and marketing company with offices in London, United Kingdom, and Amman, Jordan. We help businesses go digital, work smarter and reach more customers.",
+    "storyTitle": "Our story",
+    "story": [
+      "Futurepathtech started with a simple observation: businesses were paying one company to build their software and another to market it, and the two rarely spoke the same language. Projects slowed down, budgets leaked, and owners were left in the middle.",
+      "So we built one team that does both. Today Futurepathtech Ltd is a registered company in the United Kingdom, with our team on the ground in Amman, Jordan. We work with businesses in both regions, and we've turned what we've learned into our own products: PathHR, PathPOS and PathCRM."
+    ],
+    "founderPlaceholder": "Optional: add one or two sentences about the founder, e.g. \"Founded by [name], a [background], Futurepathtech grew from [origin] to a team of [number] specialists.\"",
+    "whereTitle": "Where we are",
+    "londonTitle": "London, United Kingdom.",
+    "londonText": "Our registered office, serving clients in the UK and Europe.",
+    "ammanTitle": "Amman, Jordan.",
+    "ammanText": "Our development and marketing team, serving clients in Jordan and the Middle East.",
+    "officesText": "Two offices, one team. Wherever you are, you get the same people, the same process and support in Arabic and English.",
+    "missionTitle": "Our mission",
+    "mission": "To give every business the technology and marketing it needs to move forward with confidence.",
+    "visionTitle": "Our vision",
+    "vision": "To be the region's most trusted partner for businesses building their digital future.",
+    "valuesTitle": "Our values",
+    "values": [
+      {
+        "title": "Clarity.",
+        "text": "We explain things simply, price them honestly and never hide behind jargon."
+      },
+      {
+        "title": "Ownership.",
+        "text": "We treat your project like our own business and stay accountable for the result."
+      },
+      {
+        "title": "Quality.",
+        "text": "We build things properly, test them thoroughly and stand behind our work."
+      },
+      {
+        "title": "Partnership.",
+        "text": "We grow when you grow, so we think long-term, not project by project."
+      },
+      {
+        "title": "Progress.",
+        "text": "We keep learning and improving, and we bring those improvements to every client."
+      }
+    ],
+    "teamTitle": "The people behind your path",
+    "teamText": "Developers, designers, marketers and strategists who care about getting it right.",
+    "teamPlaceholder": "Add a photo, name and role for each team member or department lead.",
+    "ctaTitle": "Let's build what's next, together.",
+    "ctaButton": "Work with us"
+  },
+  "process": {
+    "title": "A clear path from idea to growth.",
+    "subtitle": "No surprises, no guesswork. You'll know what happens at every step, who is responsible and when it will be done.",
+    "stepsLabel": "The five steps",
+    "steps": [
+      {
+        "title": "Discover",
+        "text": "We learn your business, your customers and your goals, and agree on what success looks like.",
+        "get": "You get: a short discovery summary with clear goals."
+      },
+      {
+        "title": "Plan",
+        "text": "We design the solution, scope the work and set a timeline and fixed price.",
+        "get": "You get: a proposal, a timeline and designs to approve before any build starts."
+      },
+      {
+        "title": "Build",
+        "text": "We develop, design and prepare campaigns in short cycles, showing you progress every [one to two] weeks.",
+        "get": "You get: regular demos and a shared progress board."
+      },
+      {
+        "title": "Launch",
+        "text": "We test everything, go live and train your team.",
+        "get": "You get: a working product, training and launch support."
+      },
+      {
+        "title": "Grow",
+        "text": "We support, improve and market what we built, guided by the numbers.",
+        "get": "You get: monthly reports, updates and growth recommendations."
+      }
+    ],
+    "promisesTitle": "Our promises",
+    "promises": [
+      "One dedicated contact person for your whole project",
+      "Fixed scope and price agreed before work starts",
+      "Progress you can see, every step of the way",
+      "Your code, designs and data always belong to you"
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "question": "How long does a project take?",
+        "answer": "A website usually takes [4 to 6] weeks, a custom system or app [2 to 4] months. We give you an exact timeline after the planning step."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "Every project is different, so we price after we understand your needs. You'll get a clear, fixed quote before we start, with no hidden fees."
+      },
+      {
+        "question": "Do you work with businesses in other countries?",
+        "answer": "Yes. With offices in London and Amman, we work with clients across the UK, Jordan and the wider region, online or in person, in Arabic and English."
+      },
+      {
+        "question": "What happens after launch?",
+        "answer": "We offer support and maintenance plans, and growth marketing packages to keep your results improving."
+      },
+      {
+        "question": "Can you take over an existing project?",
+        "answer": "Yes. We start with a review of your current system or campaigns, then recommend whether to improve it or rebuild it."
+      }
+    ],
+    "ctaTitle": "Take the first step.",
+    "ctaText": "Tell us about your project. We'll reply within one working day.",
+    "ctaButton": "Start a project"
+  },
+  "contact": {
+    "title": "Let's talk about where you're going.",
+    "subtitle": "Tell us a little about your business and what you need. We'll get back to you within one working day.",
+    "name": "Full name",
+    "namePlaceholder": "Your name",
+    "email": "Work email",
+    "emailPlaceholder": "name@company.com",
+    "phone": "Phone or WhatsApp",
+    "phonePlaceholder": "+44 or +962 …",
+    "company": "Company name",
+    "companyPlaceholder": "Your company",
+    "interest": "I'm interested in",
+    "budget": "Estimated budget",
+    "budgetPlaceholder": "[your ranges]",
+    "notSure": "Not sure yet",
+    "message": "Tell us about your project",
+    "messagePlaceholder": "What do you want to achieve?",
+    "send": "Send message",
+    "sending": "Sending",
+    "privacy": "We respect your privacy. Your details are only used to reply to you.",
+    "success": "Thank you, your message is on its way. We'll reply within one working day.",
+    "error": "Something went wrong. Please try again, or email us at [hello@futurepathtech.dev].",
+    "required": "This field is required.",
+    "invalidEmail": "Enter a valid work email.",
+    "interests": {
+      "software": "Software development",
+      "website": "Website",
+      "app": "Mobile app",
+      "marketing": "Digital marketing",
+      "pathhr": "PathHR",
+      "pathpos": "PathPOS",
+      "pathcrm": "PathCRM",
+      "unsure": "Not sure yet"
+    },
+    "officesTitle": "Other ways to reach us",
+    "ukTitle": "United Kingdom (registered office)",
+    "ukAddress": "Futurepathtech Ltd, 128 City Road, London EC1V 2NX, United Kingdom",
+    "ukPhone": "+1 302 412 1220",
+    "joTitle": "Jordan",
+    "joAddress": "مسار الغد الرقمي لتكنولوجيا المعلومات, Tla' Al Ali, Amman, Jordan",
+    "joStreetPlaceholder": "[street and building number]",
+    "joPhone": "+962 79 667 0530 (also WhatsApp)",
+    "emailLabel": "Email",
+    "websiteLabel": "Website",
+    "website": "futurepathtech.dev",
+    "hoursLabel": "Working hours",
+    "hoursPlaceholder": "[UK: Monday to Friday, 9:00 to 17:30 · Jordan: Sunday to Thursday, 9:00 to 17:00]",
+    "socialLabel": "Social",
+    "socialPlaceholder": "LinkedIn · Instagram · Facebook · X [links]",
+    "demoTitle": "Book your free demo",
+    "demoText": "Pick the product and a time that suits you. We'll show you how it fits your business in 30 minutes.",
+    "demoProduct": "Product",
+    "demoSize": "Number of employees or branches",
+    "demoSizePlaceholder": "Employees or branches",
+    "demoButton": "Book my demo",
+    "honeypot": "Company website"
+  },
+  "legal": {
+    "review": "To be reviewed",
+    "privacyIntro": "This privacy policy is a placeholder. It must be reviewed before the site launches.",
+    "termsIntro": "These terms of service are a placeholder. They must be reviewed before the site launches."
+  },
+  "notFound": {
+    "title": "This page is not on the path.",
+    "text": "The link may be out of date. Head back home and pick up from there.",
+    "home": "Back home"
+  },
+  "styleguide": {
+    "title": "Style guide",
+    "intro": "Every shared component, in the brand colours, type and shapes.",
+    "buttons": "Buttons",
+    "colours": "Colours",
+    "type": "Type",
+    "cards": "Cards",
+    "steps": "Process steps",
+    "faq": "FAQ",
+    "offices": "Offices",
+    "placeholder": "Placeholder",
+    "sampleQuestion": "How long does a project take?",
+    "sampleAnswer": "We give you an exact timeline after the planning step."
+  }
+}
