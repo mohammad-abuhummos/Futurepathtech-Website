@@ -33,7 +33,7 @@ export function Logo({
       width={file.width}
       height={file.height}
       priority={priority}
-      className={`brand-logo h-auto w-auto ${className ?? ""}`}
+      className={`brand-logo ${className ?? ""}`}
     />
   );
 }

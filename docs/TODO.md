@@ -2,7 +2,10 @@
 
 These items are still bracketed in the website copy. Do not invent them.
 
-- Client logos for the home strip. The strip stays out of the page until real logos exist.
+- Client logos for the home strip. Add them in `content/clients.ts`. Dashed slots show in development only.
+- Home photos in `public/images/home/` (`hero-team-laptop`, `team-planning`, `support-call`) are illustrative. Replace them with real team photos when available. JPEG originals sit beside the WebP files.
+- Case studies belong in `content/case-studies.ts`. Placeholder cards show in development only.
+- Approved testimonials belong in `content/testimonials.ts`. Placeholder quotes show in development only.
 - Case studies with a real client, what was done, and one proven result.
 - Approved testimonials with name, role, and company.
 - Founder sentence: name, background, origin, and team size.

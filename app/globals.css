@@ -57,6 +57,32 @@ html[lang="ar"] .font-display {
   line-height: 1.35;
 }
 
+.hero-title {
+  font-size: clamp(46px, 6vw, 76px);
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.section-title {
+  font-size: clamp(36px, 4.4vw, 52px);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+html[lang="ar"] .hero-title,
+html[lang="ar"] .section-title {
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+html[lang="ar"] .tracking-\[0\.08em\],
+html[lang="ar"] .tracking-\[0\.06em\],
+html[lang="ar"] .tracking-\[0\.1em\],
+html[lang="ar"] .tracking-\[-0\.03em\],
+html[lang="ar"] .tracking-\[-0\.035em\] {
+  letter-spacing: 0;
+}
+
 :focus-visible {
   outline: 2px solid var(--color-forest);
   outline-offset: 3px;
@@ -75,6 +101,10 @@ html[lang="ar"] .font-display {
   transform: none;
 }
 
+html[dir="rtl"] .icon-flip {
+  transform: scaleX(-1);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -84,6 +114,18 @@ html[lang="ar"] .font-display {
 @media (prefers-reduced-motion: no-preference) {
   .rise {
     animation: rise 0.4s ease-out both;
+  }
+
+  .hero-card {
+    animation: rise 300ms ease-out both;
+  }
+
+  .hero-card-2 {
+    animation-delay: 300ms;
+  }
+
+  .hero-card-3 {
+    animation-delay: 600ms;
   }
 }
 

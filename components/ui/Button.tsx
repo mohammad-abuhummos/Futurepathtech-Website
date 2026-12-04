@@ -21,11 +21,17 @@ const variants: Record<Variant, Record<Tone, string>> = {
 };
 
 const base =
-  "inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-5 py-3 text-[15px] font-semibold transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-60";
+  "inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-60";
+
+const sizes = {
+  md: "min-h-11 px-5 py-3 text-[15px]",
+  lg: "min-h-[52px] px-[22px] py-3.5 text-base",
+};
 
 type Shared = {
   variant?: Variant;
   tone?: Tone;
+  size?: keyof typeof sizes;
   className?: string;
   children: React.ReactNode;
 };
@@ -42,7 +48,8 @@ type LinkProps = Shared & {
 export function Button(props: ButtonProps | LinkProps) {
   const variant = props.variant ?? "primary";
   const tone = props.tone ?? "light";
-  const className = cn(base, variants[variant][tone], props.className);
+  const size = props.size ?? "md";
+  const className = cn(base, sizes[size], variants[variant][tone], props.className);
 
   if ("href" in props && props.href) {
     if (props.external) {
@@ -66,12 +73,23 @@ export function Button(props: ButtonProps | LinkProps) {
     );
   }
 
-  const { variant: _buttonVariant, tone: _buttonTone, className: _buttonClass, children, ...rest } =
-    props;
+  const {
+    variant: _buttonVariant,
+    tone: _buttonTone,
+    size: _buttonSize,
+    className: _buttonClass,
+    children,
+    ...rest
+  } = props;
 
   return (
     <button
-      className={cn(base, variants[_buttonVariant ?? "primary"][_buttonTone ?? "light"], _buttonClass)}
+      className={cn(
+        base,
+        sizes[_buttonSize ?? "md"],
+        variants[_buttonVariant ?? "primary"][_buttonTone ?? "light"],
+        _buttonClass,
+      )}
       {...rest}
     >
       {children}

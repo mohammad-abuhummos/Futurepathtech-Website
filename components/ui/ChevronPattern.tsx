@@ -1,11 +1,18 @@
 import { useId } from "react";
 
-export function ChevronPattern({ className = "" }: { className?: string }) {
+export function ChevronPattern({
+  className = "",
+  opacity = 0.07,
+}: {
+  className?: string;
+  opacity?: number;
+}) {
   const id = useId().replace(/:/g, "");
 
   return (
     <svg
-      className={`pointer-events-none absolute inset-0 h-full w-full opacity-[0.07] ${className}`}
+      className={`pointer-events-none absolute inset-0 h-full w-full ${className}`}
+      style={{ opacity }}
       aria-hidden="true"
     >
       <defs>
